@@ -25,7 +25,7 @@ export function FeaturedProjectsSection() {
             href="/portfolio"
             className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-accent transition-colors pb-2"
           >
-            <span>Explore All 12+ Projects</span>
+            <span>Explore All 13+ Projects</span>
             <ArrowUpRight className="w-4 h-4 text-accent" />
           </Link>
         </div>

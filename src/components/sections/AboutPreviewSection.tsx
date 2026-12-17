@@ -101,7 +101,7 @@ export function AboutPreviewSection() {
               </Button>
               <a
                 href="/cv/designer-cv.pdf"
-                download="Amanu-Moges-Graphic-Designer-CV.pdf"
+                download="Amanuel-Getu-Graphic-Designer-CV.pdf"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full border-2 border-neutral-300 hover:border-primary hover:bg-primary hover:text-white text-sm font-semibold text-primary transition-all duration-300"
               >
                 <Download className="w-4 h-4" />

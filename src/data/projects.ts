@@ -2,6 +2,63 @@ import { Project } from "@/types";
 
 export const projectsData: Project[] = [
   {
+    id: "proj-13",
+    slug: "tokkummaa-custom-jersey-tshirt-design",
+    title: "Tokkummaa F.C & Custom Sports Jersey Collection",
+    category: "T-shirt Design",
+    subcategory: "Custom Jersey & Sublimation Apparel",
+    description: "Custom football kit, sports jersey mockups, and sublimation print patterns featuring Tokkummaa F.C (#77), halftone gradients, distressed stripes, and traditional Ethiopian cultural motifs.",
+    thumbnail: "/tshirt-designs/tokkummaa-fc-jersey.jpg",
+    coverImage: "/tshirt-designs/tokkummaa-fc-jersey.jpg",
+    gallery: [
+      "/tshirt-designs/tokkummaa-fc-jersey.jpg",
+      "/tshirt-designs/green-halftone-kit.png",
+      "/tshirt-designs/maroon-stripe-kit.png",
+      "/tshirt-designs/ethiopian-cultural-jersey.jpg",
+    ],
+    tools: ["Adobe Photoshop", "Adobe Illustrator", "CorelDRAW"],
+    year: "2026",
+    featured: true,
+    client: "Tokkummaa F.C & Custom Apparel Clients",
+    role: "Apparel & Sublimation Graphic Designer",
+    duration: "2 Weeks",
+    overview:
+      "A versatile collection of custom football jerseys and sublimated t-shirt designs engineered for both on-field athletic performance and cultural pride. The series spans full front-and-back kit mockups for Tokkummaa F.C ('AMANO 77' / 'T.M.I') alongside cut-and-sew sublimation print templates ready for textile production.",
+    objectives: [
+      "Create bold, high-visibility sports jersey aesthetics with balanced front chest lettering and back player numbering.",
+      "Prepare seamless cut-and-sew sublimation front panel files (including halftone gradients, jagged distressed stripes, and traditional Tibeb cultural borders).",
+      "Ensure crisp ink saturation and clean collar/sleeve alignment across athletic polyester fabrics.",
+      "Present realistic 3D front-and-back jersey mockups for team approval before print production."
+    ],
+    process: [
+      {
+        stepNumber: "01",
+        title: "Concept & Pattern Art Direction",
+        description: "Developed four distinct visual directions: vibrant green-and-yellow mesh geometry for Tokkummaa F.C, neon-green halftone fades, classic maroon-and-white distressed stripes, and heritage cross/Tibeb cultural patterns."
+      },
+      {
+        stepNumber: "02",
+        title: "Sublimation Panel Layout",
+        description: "Constructed exact cut-and-sew pattern templates (front panels, sleeves, and necklines) with clean seam allowances and centered crest/sponsor placements."
+      },
+      {
+        stepNumber: "03",
+        title: "3D Mockup & Print Preparation",
+        description: "Rendered realistic front-and-back kit presentations and exported high-resolution CMYK/RGB print-ready files for direct textile sublimation."
+      }
+    ],
+    deliverables: [
+      "Front & Back 3D Jersey Presentation Mockups",
+      "Cut-and-Sew Sublimation Print Templates",
+      "Custom Crest, Sponsor & Player Number Typography",
+      "Print-Ready High-Resolution Production Files"
+    ],
+    results: [
+      "Approved for full team kit production and custom apparel orders.",
+      "Zero alignment or color-bleed issues during textile sublimation."
+    ]
+  },
+  {
     id: "proj-1",
     slug: "aurora-luxury-branding",
     title: "Aurora Botanicals Visual Identity",
@@ -65,7 +122,7 @@ export const projectsData: Project[] = [
       "Retained as creative brand consultant across seasonal product expansions."
     ],
     testimonial: {
-      quote: "Amanu took our abstract vision and sculpted it into a timeless masterpiece. The feedback on our packaging and unboxing experience has been phenomenal.",
+      quote: "Amanuel took our abstract vision and sculpted it into a timeless masterpiece. The feedback on our packaging and unboxing experience has been phenomenal.",
       author: "Helena Rostova",
       role: "Creative Director",
       company: "Aurora Botanicals"
@@ -208,7 +265,7 @@ export const projectsData: Project[] = [
     ],
     tools: ["Adobe Illustrator", "Photoshop", "CorelDRAW"],
     year: "2024",
-    featured: true,
+    featured: false,
     client: "Veloce Studio Apparel",
     role: "Merchandise & Textile Graphic Designer",
     duration: "5 Weeks",

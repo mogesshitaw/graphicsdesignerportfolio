@@ -99,7 +99,7 @@ export function HeroSection() {
                   {profileData.stats.yearsExperience}+
                 </div>
                 <div className="text-xs sm:text-sm text-neutral-500 font-medium">
-                  Years of Craft
+                  Year of Craft
                 </div>
               </div>
               <div>
@@ -158,7 +158,7 @@ export function HeroSection() {
                 </div>
               </div>
 
-              {/* Floating Badge 1: 5+ Years Experience */}
+              {/* Floating Badge 1: 1+ Year Experience */}
               <motion.div
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
@@ -169,11 +169,11 @@ export function HeroSection() {
                 </div>
                 <div>
                   <div className="text-xs text-neutral-500 font-medium">Design Craft</div>
-                  <div className="text-sm font-bold text-primary">5+ Years Pro</div>
+                  <div className="text-sm font-bold text-primary">1+ Year Pro</div>
                 </div>
               </motion.div>
 
-              {/* Floating Badge 2: 150+ Projects */}
+              {/* Floating Badge 2: 35+ Projects */}
               <motion.div
                 animate={{ y: [0, 8, 0] }}
                 transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1 }}
@@ -184,7 +184,7 @@ export function HeroSection() {
                 </div>
                 <div>
                   <div className="text-xs text-neutral-500 font-medium">Proven Track</div>
-                  <div className="text-sm font-bold text-primary">150+ Projects</div>
+                  <div className="text-sm font-bold text-primary">{profileData.stats.completedProjects}+ Projects</div>
                 </div>
               </motion.div>
             </div>

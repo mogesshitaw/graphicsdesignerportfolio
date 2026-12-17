@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "Addis Ababa Designer",
     "Print Design",
     "Aman Graphics",
-    "Amanu Moges",
+    "Amanuel Getu",
   ],
   authors: [{ name: profileData.name, url: "https://amangraphics.design" }],
   creator: profileData.name,

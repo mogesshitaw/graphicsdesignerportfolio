@@ -15,7 +15,7 @@ import { PortfolioSlide } from "@/types";
 export function PortfolioClient() {
   const [viewMode, setViewMode] = useState<"slides" | "cases">("slides");
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
-  const [selectedFolder, setSelectedFolder] = useState<"All" | "AG-final-portfolio-1" | "AMANU-port-folio1">("All");
+  const [selectedFolder, setSelectedFolder] = useState<"All" | "AG-final-portfolio-1" | "AMANU-port-folio1" | "tshirt-designs">("All");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
   // Lightbox state for slides
@@ -78,7 +78,7 @@ export function PortfolioClient() {
       <SectionHeading
         badge="Complete Portfolio Gallery"
         title="Visual Identity, Packaging &amp; Print Archive"
-        subtitle="Browse all 37 original high-resolution design slides from AG Final Portfolio &amp; AMANU Portfolio, or explore in-depth client case studies."
+        subtitle="Browse all 41 original high-resolution design slides across AG Final Portfolio, AMANU Portfolio &amp; Custom T-Shirt Designs, or explore in-depth client case studies."
         align="center"
       />
 
@@ -94,11 +94,11 @@ export function PortfolioClient() {
             }`}
           >
             <Grid className="w-4 h-4" />
-            <span>All 37 Portfolio Slides</span>
+            <span>All {allPortfolioSlides.length} Portfolio Slides</span>
             <span className={`px-2 py-0.5 rounded-full text-[11px] font-mono ${
               viewMode === "slides" ? "bg-white/20 text-white" : "bg-neutral-300 text-neutral-700"
             }`}>
-              37
+              {allPortfolioSlides.length}
             </span>
           </button>
 
@@ -115,7 +115,7 @@ export function PortfolioClient() {
             <span className={`px-2 py-0.5 rounded-full text-[11px] font-mono ${
               viewMode === "cases" ? "bg-white/20 text-white" : "bg-neutral-300 text-neutral-700"
             }`}>
-              12
+              {projectsData.length}
             </span>
           </button>
         </div>
@@ -132,7 +132,7 @@ export function PortfolioClient() {
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder={
               viewMode === "slides"
-                ? "Search across all 37 slides by title, category, or folder..."
+                ? `Search across all ${allPortfolioSlides.length} slides by title, category, or folder...`
                 : "Search case studies by keyword, client, or software..."
             }
             className="w-full pl-12 pr-4 py-3 rounded-full bg-white border border-neutral-300 text-sm focus:outline-none focus:border-accent shadow-xs"
@@ -154,7 +154,8 @@ export function PortfolioClient() {
               Collection:
             </span>
             {[
-              { id: "All", label: "All Collections", count: 37 },
+              { id: "All", label: "All Collections", count: allPortfolioSlides.length },
+              { id: "tshirt-designs", label: "T-Shirt & Jersey Designs", count: 4 },
               { id: "AG-final-portfolio-1", label: "AG Final Portfolio", count: 18 },
               { id: "AMANU-port-folio1", label: "AMANU Portfolio", count: 19 },
             ].map((f) => {

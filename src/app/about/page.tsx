@@ -17,9 +17,9 @@ import { DynamicIcon } from "@/components/ui/DynamicIcon";
 import { profileData } from "@/data/profile";
 
 export const metadata: Metadata = {
-  title: "About Amanu Getu | Senior Graphic Designer & Visual Strategist",
+  title: "About Amanuel Getu | Graphic Designer & Visual Strategist",
   description:
-    "Learn about Amanu Getu, a Senior Graphic Designer with 5+ years of experience in brand identity, print design, editorial publication, and creative direction.",
+    "Learn about Amanuel Getu, a Graphic Designer with 1+ year of experience in brand identity, custom t-shirt & jersey design, print design, and creative direction.",
 };
 
 export default function AboutPage() {
@@ -71,7 +71,7 @@ export default function AboutPage() {
                 {profileData.stats.yearsExperience}+
               </div>
               <div className="text-xs text-neutral-500 font-medium">
-                Years Experience
+                Year Experience
               </div>
             </div>
             <div>
@@ -103,7 +103,7 @@ export default function AboutPage() {
           <div className="pt-2 flex flex-wrap items-center gap-4">
             <a
               href="/cv/designer-cv.pdf"
-              download="Amanu-Getu-Graphic-Designer-CV.pdf"
+              download="Amanuel-Getu-Graphic-Designer-CV.pdf"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-colors shadow-md shadow-accent/20"
             >
               <Download className="w-4 h-4" />

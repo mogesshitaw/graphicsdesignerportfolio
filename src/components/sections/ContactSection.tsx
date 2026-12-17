@@ -8,9 +8,8 @@ import {
   MapPin,
   Send,
   CheckCircle,
-  ExternalLink,
+  Instagram,
   Clock,
-  Sparkles,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -60,7 +59,7 @@ export function ContactSection() {
       `New Project Inquiry from ${formData.name}: ${formData.service}`
     );
     const body = encodeURIComponent(
-      `Hi Aman,\n\nName: ${formData.name}\nEmail: ${formData.email}\nService Interested: ${formData.service}\nBudget Range: ${formData.budget}\n\nProject Details:\n${formData.message}\n\nSent from Portfolio Website.`
+      `Hi Amanuel,\n\nName: ${formData.name}\nEmail: ${formData.email}\nService Interested: ${formData.service}\nBudget Range: ${formData.budget}\n\nProject Details:\n${formData.message}\n\nSent from Portfolio Website.`
     );
     window.location.href = `mailto:${profileData.contact.email}?subject=${subject}&body=${body}`;
     setSubmitted(true);
@@ -79,8 +78,41 @@ export function ContactSection() {
               className="mb-6"
             />
 
-            {/* Direct Contact Cards */}
+            {/* Direct Personal Contact Cards */}
             <div className="space-y-4">
+              <div className="p-4 rounded-2xl bg-neutral-50 border border-neutral-200 flex items-center gap-4">
+                <div className="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center shrink-0">
+                  <Phone className="w-6 h-6 text-accent" />
+                </div>
+                <div>
+                  <div className="text-xs text-neutral-500 font-semibold uppercase tracking-wider">
+                    Direct Phone Numbers
+                  </div>
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-0.5">
+                    <a
+                      href={`tel:${profileData.contact.phone}`}
+                      className="text-base font-bold text-primary hover:text-accent transition-colors"
+                    >
+                      {profileData.contact.displayPhone}
+                    </a>
+                    {profileData.contact.displaySecondaryPhone && (
+                      <>
+                        <span className="text-neutral-300">/</span>
+                        <a
+                          href={`tel:${profileData.contact.secondaryPhone}`}
+                          className="text-base font-bold text-primary hover:text-accent transition-colors"
+                        >
+                          {profileData.contact.displaySecondaryPhone}
+                        </a>
+                      </>
+                    )}
+                  </div>
+                  <div className="text-xs text-neutral-500">
+                    Call {profileData.name} directly
+                  </div>
+                </div>
+              </div>
+
               <a
                 href={profileData.contact.whatsappUrl}
                 target="_blank"
@@ -112,12 +144,34 @@ export function ContactSection() {
                   <div className="text-xs text-neutral-500 font-semibold uppercase tracking-wider">
                     Direct Email
                   </div>
-                  <div className="text-base font-bold text-primary group-hover:text-accent transition-colors">
+                  <div className="text-base font-bold text-primary group-hover:text-accent transition-colors break-all">
                     {profileData.contact.email}
                   </div>
                   <div className="text-xs text-neutral-500">For formal briefs &amp; RFPs</div>
                 </div>
               </a>
+
+              {profileData.socialLinks.instagram && (
+                <a
+                  href={profileData.socialLinks.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-4 p-4 rounded-2xl bg-neutral-50 border border-neutral-200 hover:bg-neutral-100 transition-colors group"
+                >
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                    <Instagram className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <div className="text-xs text-neutral-500 font-semibold uppercase tracking-wider">
+                      Instagram
+                    </div>
+                    <div className="text-base font-bold text-primary group-hover:text-accent transition-colors">
+                      @amanu.1921
+                    </div>
+                    <div className="text-xs text-neutral-500">DM or view latest design reels</div>
+                  </div>
+                </a>
+              )}
 
               <div className="flex items-center gap-4 p-4 rounded-2xl bg-neutral-50 border border-neutral-200">
                 <div className="w-12 h-12 rounded-xl bg-neutral-200 text-neutral-700 flex items-center justify-center shrink-0">

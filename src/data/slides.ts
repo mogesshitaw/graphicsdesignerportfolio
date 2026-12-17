@@ -2,6 +2,54 @@ import { PortfolioSlide } from "@/types";
 
 export const allPortfolioSlides: PortfolioSlide[] = [
   // ==========================================
+  // Custom T-Shirt & Jersey Designs (4 Slides)
+  // ==========================================
+  {
+    id: "tshirt-01",
+    slideNumber: 1,
+    folder: "tshirt-designs",
+    folderLabel: "T-Shirt Designs",
+    title: "Tokkummaa F.C Custom Football Jersey (#77)",
+    category: "T-shirt Design",
+    image: "/tshirt-designs/tokkummaa-fc-jersey.jpg",
+    description: "Front and back 3D football kit mockup featuring green & yellow chevron geometry, T.M.I chest branding, and AMANO #77 back print.",
+    relatedSlug: "tokkummaa-custom-jersey-tshirt-design",
+  },
+  {
+    id: "tshirt-02",
+    slideNumber: 2,
+    folder: "tshirt-designs",
+    folderLabel: "T-Shirt Designs",
+    title: "Neon Green Halftone & Stripe Jersey Panel",
+    category: "T-shirt Design",
+    image: "/tshirt-designs/green-halftone-kit.png",
+    description: "Cut-and-sew sublimation sports jersey front template with black-to-lime halftone dot shoulders, vertical gradient stripes, and AB crest.",
+    relatedSlug: "tokkummaa-custom-jersey-tshirt-design",
+  },
+  {
+    id: "tshirt-03",
+    slideNumber: 3,
+    folder: "tshirt-designs",
+    folderLabel: "T-Shirt Designs",
+    title: "Maroon & White Distressed Stripe Kit",
+    category: "T-shirt Design",
+    image: "/tshirt-designs/maroon-stripe-kit.png",
+    description: "Sublimation football jersey front pattern combining classic white base with jagged maroon brush-stroke vertical stripes and gold crest.",
+    relatedSlug: "tokkummaa-custom-jersey-tshirt-design",
+  },
+  {
+    id: "tshirt-04",
+    slideNumber: 4,
+    folder: "tshirt-designs",
+    folderLabel: "T-Shirt Designs",
+    title: "Ethiopian Cultural Cross & Tibeb Jersey",
+    category: "T-shirt Design",
+    image: "/tshirt-designs/ethiopian-cultural-jersey.jpg",
+    description: "Vibrant red-to-yellow gradient sublimation t-shirt pattern adorned with traditional Ethiopian cross emblems and woven Tibeb hem border.",
+    relatedSlug: "tokkummaa-custom-jersey-tshirt-design",
+  },
+
+  // ==========================================
   // AG-final-portfolio-1 (18 Slides)
   // ==========================================
   {
@@ -211,7 +259,7 @@ export const allPortfolioSlides: PortfolioSlide[] = [
     slideNumber: 1,
     folder: "AMANU-port-folio1",
     folderLabel: "AMANU Portfolio",
-    title: "Amanu Moges Portfolio Introduction",
+    title: "Amanuel Getu Portfolio Introduction",
     category: "Branding",
     image: "/AMANU-port-folio1/page-01.jpg",
     description: "Creative designer profile introduction, title cover, and visual studio statement.",

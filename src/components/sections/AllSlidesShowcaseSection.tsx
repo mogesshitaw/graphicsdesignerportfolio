@@ -10,7 +10,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { LightboxModal } from "@/components/ui/LightboxModal";
 
 export function AllSlidesShowcaseSection() {
-  const [filterFolder, setFilterFolder] = useState<"All" | "AG-final-portfolio-1" | "AMANU-port-folio1">("All");
+  const [filterFolder, setFilterFolder] = useState<"All" | "AG-final-portfolio-1" | "AMANU-port-folio1" | "tshirt-designs">("All");
   const [activeSlideIndex, setActiveSlideIndex] = useState<number | null>(null);
 
   const displayedSlides = allPortfolioSlides.filter((s) => {
@@ -28,16 +28,17 @@ export function AllSlidesShowcaseSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
           <SectionHeading
-            badge="Complete 37-Slide Archive"
+            badge={`Complete ${allPortfolioSlides.length}-Slide Archive`}
             title="Every Masterpiece In One Place"
-            subtitle="Browse all original design slides across AG Final Portfolio and AMANU Portfolio. Click any slide to view in high resolution."
+            subtitle="Browse all original design slides across Custom T-Shirts, AG Final Portfolio, and AMANU Portfolio. Click any slide to view in high resolution."
             className="mb-0"
           />
 
           {/* Collection Filter Buttons */}
-          <div className="flex items-center gap-2 bg-neutral-100 p-1 rounded-full text-xs font-semibold shrink-0">
+          <div className="flex flex-wrap items-center gap-2 bg-neutral-100 p-1 rounded-full text-xs font-semibold shrink-0">
             {[
-              { id: "All", label: "All 37 Slides" },
+              { id: "All", label: `All ${allPortfolioSlides.length} Slides` },
+              { id: "tshirt-designs", label: "T-Shirts (4)" },
               { id: "AG-final-portfolio-1", label: "AG (18)" },
               { id: "AMANU-port-folio1", label: "AMANU (19)" },
             ].map((f) => (
@@ -122,7 +123,7 @@ export function AllSlidesShowcaseSection() {
             href="/portfolio"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-bold text-xs hover:bg-accent-hover transition-colors shadow-md shadow-accent/20 shrink-0"
           >
-            <span>Explore All 37 Slides &amp; Filters</span>
+            <span>Explore All {allPortfolioSlides.length} Slides &amp; Filters</span>
             <ArrowUpRight className="w-4 h-4" />
           </Link>
         </div>

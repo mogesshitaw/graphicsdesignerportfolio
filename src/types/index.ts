@@ -46,7 +46,7 @@ export interface Project {
 export interface PortfolioSlide {
   id: string;
   slideNumber: number;
-  folder: 'AG-final-portfolio-1' | 'AMANU-port-folio1';
+  folder: 'AG-final-portfolio-1' | 'AMANU-port-folio1' | 'tshirt-designs';
   folderLabel: string;
   title: string;
   category: ProjectCategory;
@@ -116,6 +116,8 @@ export interface Profile {
     email: string;
     phone: string;
     displayPhone: string;
+    secondaryPhone?: string;
+    displaySecondaryPhone?: string;
     whatsappNumber: string;
     whatsappUrl: string;
     location: string;

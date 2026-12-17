@@ -5,9 +5,9 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { profileData } from "@/data/profile";
 
 export const metadata: Metadata = {
-  title: "Contact Amanu Getu | Design Inquiries & Bookings",
+  title: "Contact Amanuel Getu | Design Inquiries & Bookings",
   description:
-    "Get in touch with Amanu Getu for brand identity, packaging, poster design, and creative direction. Available for freelance projects worldwide.",
+    "Get in touch with Amanuel Getu for brand identity, packaging, poster design, and creative direction. Available for freelance projects worldwide.",
 };
 
 export default function ContactPage() {

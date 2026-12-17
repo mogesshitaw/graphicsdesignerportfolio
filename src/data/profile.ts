@@ -1,16 +1,16 @@
 import { Profile } from "@/types";
 
 export const profileData: Profile = {
-  name: "Amanu Moges",
+  name: "Amanuel Getu",
   brandName: "Aman Graphics",
   title: "Senior Graphic Designer & Brand Identity Specialist",
   subtitle: "Visual Strategist • Brand Architect • Editorial Designer",
   tagline: "Turning Ideas Into Visual Experiences.",
-  bio: "Senior Graphic Designer with 5+ years of dedicated experience crafting distinctive brand identities, editorial print layouts, high-impact marketing collateral, and digital design systems. I combine strategic thinking with creative craftsmanship to help forward-thinking brands stand out.",
+  bio: "Graphic Designer with 1+ year of dedicated experience crafting distinctive brand identities, custom apparel & jersey designs, editorial print layouts, and high-impact marketing collateral. I combine strategic thinking with creative craftsmanship to help forward-thinking brands stand out.",
   extendedBio: [
-    "Hello! I'm Amanu, a creative graphic designer and visual identity specialist based in Addis Ababa, working with clients across the globe.",
-    "Over the last half-decade, I have partnered with startups, corporate enterprises, hospitality brands, and creative agencies to elevate their visual communication. My focus is rooted in clean typography, balanced proportion, deliberate color psychology, and memorable iconography.",
-    "Whether designing an entire corporate identity from scratch, crafting an eye-catching billboard campaign, or producing bespoke packaging that commands attention on retail shelves, I treat every project as an opportunity to solve problems visually and inspire audiences."
+    "Hello! I'm Amanuel, a creative graphic designer and visual identity specialist based in Addis Ababa, working with clients across the globe.",
+    "Over the past year+, I have partnered with startups, sports clubs, local businesses, and creative teams to elevate their visual communication. My focus is rooted in clean typography, balanced proportion, deliberate color psychology, and memorable iconography.",
+    "Whether designing an entire brand identity from scratch, crafting custom sublimated sports jerseys and t-shirts, or producing bespoke packaging that commands attention, I treat every project as an opportunity to solve problems visually and inspire audiences."
   ],
   avatar: "/AMANU-port-folio1/page-01.jpg",
   heroImage: "/AG-final-portfolio-1/page-01.jpg",
@@ -21,17 +21,19 @@ export const profileData: Profile = {
     noticeText: "Currently accepting select branding & design commissions for Q1/Q2",
   },
   stats: {
-    yearsExperience: 5,
-    completedProjects: 150,
-    satisfiedClients: 65,
+    yearsExperience: 1,
+    completedProjects: 35,
+    satisfiedClients: 20,
     onTimeDelivery: 100,
   },
   contact: {
-    email: "amanu.design@gmail.com",
-    phone: "+251 91 234 5678",
-    displayPhone: "+251 91 234 5678",
-    whatsappNumber: "+251912345678",
-    whatsappUrl: "https://wa.me/251912345678?text=Hi%20Amanu%2C%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20collaborate%20on%20a%20project!",
+    email: "getuamanuel78@gmail.com",
+    phone: "+251976326201",
+    displayPhone: "0976326201",
+    secondaryPhone: "+251954348248",
+    displaySecondaryPhone: "0954348248",
+    whatsappNumber: "+251976326201",
+    whatsappUrl: "https://wa.me/251976326201?text=Hi%20Amanuel%2C%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20collaborate%20on%20a%20project!",
     location: "Bole, Addis Ababa, Ethiopia",
     workingHours: "Mon – Sat: 9:00 AM – 6:00 PM (EAT / UTC+3)",
     formspreeEndpoint: "https://formspree.io/f/xyzgqprb", // Easily replaceable by user
@@ -39,8 +41,8 @@ export const profileData: Profile = {
   socialLinks: {
     behance: "https://behance.net/amangraphics",
     dribbble: "https://dribbble.com/amangraphics",
-    instagram: "https://instagram.com/aman.graphics",
-    linkedin: "https://linkedin.com/in/amanugraphics",
+    instagram: "https://instagram.com/amanu.1921",
+    linkedin: "https://linkedin.com/in/amanuelgetu",
     telegram: "https://t.me/amangraphics",
   },
   tools: [
@@ -96,53 +98,41 @@ export const profileData: Profile = {
   ],
   experiences: [
     {
-      role: "Lead Visual Designer & Creative Consultant",
+      role: "Graphic Designer & Brand Identity Specialist",
       company: "Aman Graphics Studio",
-      period: "2022 – Present",
+      period: "2025 – Present",
       location: "Addis Ababa, Ethiopia",
-      description: "Directing brand identity architecture, publication art direction, and campaign design for international and domestic brands across technology, retail, and hospitality.",
+      description: "Designing brand identities, custom football jerseys & apparel graphics, social media campaigns, and print collateral for startups, sports teams, and local businesses.",
       highlights: [
-        "Delivered 70+ comprehensive branding systems with complete identity guidelines.",
-        "Increased client conversion rates by an average of 34% through redesigned promotional packaging and digital collateral.",
-        "Managed pre-press workflows with regional and overseas commercial print houses."
+        "Delivered custom brand identities, logos, and sublimation-ready sports t-shirt & jersey designs.",
+        "Produced high-impact social media visuals, event posters, and packaging layouts.",
+        "Collaborated closely with local print houses for CMYK color calibration and textile printing."
       ]
     },
     {
-      role: "Senior Graphic Designer",
-      company: "Apex Media & Advertising",
-      period: "2020 – 2022",
+      role: "Junior Graphic & Apparel Print Designer",
+      company: "Freelance & Studio Projects",
+      period: "2024 – 2025",
       location: "Addis Ababa",
-      description: "Spearheaded visual creative output for major telecommunications, banking, and retail advertising campaigns across billboard, print, and digital channels.",
+      description: "Hands-on prepress setup, vector illustration, custom jersey sublimation templates, and corporate stationery.",
       highlights: [
-        "Created large-format billboard graphics seen by millions across major urban routes.",
-        "Standardized social media asset workflows, slashing production turnaround by 40%.",
-        "Mentored junior graphic designers in typographic discipline and vector geometry."
-      ]
-    },
-    {
-      role: "Junior Graphic & Production Designer",
-      company: "Prism Print & Design House",
-      period: "2019 – 2020",
-      location: "Addis Ababa",
-      description: "Hands-on prepress setup, color calibration, packaging dielines, and corporate stationeries.",
-      highlights: [
-        "Mastered CMYK separation, spot varnish masks, foil stamping, and offset print techniques.",
-        "Designed hundreds of luxury business cards, brochures, flyers, and event signage."
+        "Mastered vector curve precision, halftone gradients, and cut-and-sew apparel template layouts.",
+        "Designed business cards, flyers, posters, and merchandise graphics."
       ]
     }
   ],
   education: [
     {
-      degree: "B.A. in Graphic Design & Visual Communication",
-      institution: "Addis Ababa University, Alle School of Fine Arts and Design",
-      period: "2015 – 2019",
-      description: "Focus on design theory, semiotics, color science, typography history, and traditional printmaking."
+      degree: "Graphic Design & Visual Communication Training",
+      institution: "Addis Ababa Design & Creative Arts",
+      period: "2023 – 2024",
+      description: "Focus on typography, color theory, brand identity systems, vector illustration, and print production."
     },
     {
-      degree: "Professional Certificate in Brand Identity & Typography",
-      institution: "Design Masters Institute",
-      period: "2021",
-      description: "Advanced study in brand strategy, corporate identity guidelines, and vector icon systems."
+      degree: "Certificate in Brand Identity & Apparel Graphics",
+      institution: "Creative Studio Workshop",
+      period: "2024",
+      description: "Practical training in logo systems, Adobe Illustrator/Photoshop workflows, and textile sublimation print prep."
     }
   ],
   philosophy: {
@@ -172,7 +162,7 @@ export const profileData: Profile = {
       clientName: "Samuel Tefera",
       clientRole: "Founder & Managing Director",
       clientCompany: "EthioRoast Artisan Coffee",
-      quote: "Amanu transformed our coffee brand from an everyday local roastery into a premium retail experience. The packaging design and brand guidelines he delivered were celebrated by our distributors across three continents.",
+      quote: "Amanuel transformed our coffee brand from an everyday local roastery into a premium retail experience. The packaging design and brand guidelines he delivered were celebrated by our distributors across three continents.",
       projectTitle: "EthioRoast Brand & Packaging Overhaul",
       rating: 5,
     },
@@ -181,7 +171,7 @@ export const profileData: Profile = {
       clientName: "Bethlehem Haile",
       clientRole: "Marketing Director",
       clientCompany: "Nova Horizon Tech",
-      quote: "Working with Aman Graphics was seamless. Amanu understood our technical complexity and translated it into crisp, modern marketing posters and digital event collateral that truly resonated with enterprise clients.",
+      quote: "Working with Aman Graphics was seamless. Amanuel understood our technical complexity and translated it into crisp, modern marketing posters and digital event collateral that truly resonated with enterprise clients.",
       projectTitle: "Nova Horizon Summit Campaign",
       rating: 5,
     },
@@ -190,7 +180,7 @@ export const profileData: Profile = {
       clientName: "Dawit Kebede",
       clientRole: "Creative Producer",
       clientCompany: "Urban Beats Music Festival",
-      quote: "The promotional posters and streetwear merchandise designs Amanu created generated massive hype. His typography and color choices set the visual rhythm for the entire festival.",
+      quote: "The promotional posters and streetwear merchandise designs Amanuel created generated massive hype. His typography and color choices set the visual rhythm for the entire festival.",
       projectTitle: "Urban Beats Festival Identity & Merchandise",
       rating: 5,
     },
@@ -199,7 +189,7 @@ export const profileData: Profile = {
       clientName: "Hellen Wolde",
       clientRole: "CEO",
       clientCompany: "Silk & Stone Boutique",
-      quote: "From our luxury foil-stamped business cards to the store signage and shopping bags, every touchpoint exudes elegance. Amanu is a master of his craft and a joy to work with.",
+      quote: "From our luxury foil-stamped business cards to the store signage and shopping bags, every touchpoint exudes elegance. Amanuel is a master of his craft and a joy to work with.",
       projectTitle: "Silk & Stone Luxury Identity",
       rating: 5,
     }

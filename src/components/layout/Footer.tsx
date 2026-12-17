@@ -36,7 +36,7 @@ export function Footer() {
               {profileData.bio}
             </p>
 
-            <div className="pt-2 flex items-center gap-3">
+            <div className="pt-2 flex flex-wrap items-center gap-3">
               <a
                 href={profileData.contact.whatsappUrl}
                 target="_blank"
@@ -51,7 +51,19 @@ export function Footer() {
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-neutral-800 border border-neutral-700 text-neutral-300 text-xs font-medium hover:bg-neutral-700 transition-colors"
               >
                 <Mail className="w-3.5 h-3.5 text-accent" />
-                <span>Email Aman</span>
+                <span>Email Amanuel</span>
+              </a>
+              <a
+                href={`tel:${profileData.contact.phone}`}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-neutral-800 border border-neutral-700 text-neutral-300 text-xs font-medium hover:bg-neutral-700 transition-colors"
+              >
+                <Phone className="w-3.5 h-3.5 text-accent" />
+                <span>
+                  {profileData.contact.displayPhone}
+                  {profileData.contact.displaySecondaryPhone
+                    ? ` / ${profileData.contact.displaySecondaryPhone}`
+                    : ""}
+                </span>
               </a>
             </div>
           </div>
@@ -164,7 +176,7 @@ export function Footer() {
                     rel="noopener noreferrer"
                     className="text-neutral-300 hover:text-accent transition-colors flex items-center justify-between"
                   >
-                    <span>Instagram</span>
+                    <span>Instagram (@amanu.1921)</span>
                     <span className="text-xs text-neutral-600">↗</span>
                   </a>
                 </li>
